@@ -1,6 +1,6 @@
-# oz
+# hi, i'm oz.
 
-## yes helo
+*o hello!*
 
 i solve problems by building systems. 
 
