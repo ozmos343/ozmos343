@@ -60,6 +60,7 @@ systems:
 - [markus-mirror](https://github.com/ozmos343/markus-mirror) — a self-assessment dossier: what i claim about myself, the evidence, and the verdicts, kept in separate columns so i can't fool myself.
 
 toys:
+- [casuconsulto.click](https://github.com/ozmos343/casuconsulto.click) — an incremental game where this site wakes up: a blank page, idling, accumulating visitors and ideas until something manifests. in progress, playable on preview.
 - [rng](https://github.com/ozmos343/rng) — random website generator. every generated site is destroyable, and destroying them is the point.
 - [343-engine](https://github.com/ozmos343/343-engine) — 343•e², the eternity engine: generative visuals that never repeat.
 - [art-plates](https://github.com/ozmos343/art-plates) — stills from the glitch work, presented properly.
