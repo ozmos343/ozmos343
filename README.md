@@ -2,18 +2,18 @@
 
 *o hello!*
 
-i solve problems by building systems.
+i solve problems by building systems. this is either a philosophy or a compulsion; the evidence is compatible with both, so we keep building and let the jury deliberate.
 
 something itches — a tool that doesn't exist, a process that wastes my time, a question nobody's answered well — and i design the thing that fixes it.
-then direct ai to build it.
+then direct ai to build it. scratching the itch by hand would be dignified, presumably. nobody here is optimizing for dignity.
 
 the ideas and the calls are mine. tacitus (my ai coworker — more on him below) drafts the specs from my riffing, we iterate on them together, and the implementation is the machine's.
 
 i'm a writer. essays, journals, lyrics — the writing is the throughline under everything here, music included.
-25 years making music, 21 playing guitar, and the words are what hold it together.
+25 years making music, 21 playing guitar, and the words are what hold it together. the guitar had its chance to be the throughline. it knows what it did. (nothing. it did nothing. that's the problem with guitars.)
 
 i live in the open. my recovery, my process, my numbers — public by my own call, with other people's names and business kept out of it.
-if i used ai to make something, i say so, and i say which part was mine.
+if i used ai to make something, i say so, and i say which part was mine. provenance is not a confession booth, it's a label on the jar.
 
 ## what i build
 
@@ -28,7 +28,7 @@ if i used ai to make something, i say so, and i say which part was mine.
 - **[docs](https://docs.casuconsulto.click)** and **[wiki](https://wiki.casuconsulto.click)** — the operators manual and the personal face of the whole system. documentation is a first-class citizen here, not an afterthought.
 - **[cybergnosis](https://github.com/ozmos343/cybergnosis)** — an arena-survivor game, built to spec.
 
-lately: contributing back upstream too, not just building my own stuff.
+lately: contributing back upstream too, not just building my own stuff. turns out other people's codebases also itch.
 
 ### everything else, briefly
 
@@ -67,26 +67,26 @@ toys:
 
 ## music
 
-25 years making music, 21 playing guitar.
+25 years making music, 21 playing guitar. the arithmetic refuses to become a career, so it became an archive instead.
 ~2,900 songs on suno, 600+ public — browse them at [suno.casuconsulto.click](https://suno.casuconsulto.click), or hear the curated cut at [la.playa](https://tunes.casuconsulto.click).
 
-before suno, and alongside it: 892 tracks across 27 soundcloud accounts, 2011–2023
+before suno, and alongside it: 892 tracks across 27 soundcloud accounts, 2011–2023. twenty-seven accounts is not a discography, it's a witness protection program.
 full list in [SOUNDCLOUD.md](SOUNDCLOUD.md). bandcamp: [ozmodic.bandcamp.com](https://ozmodic.bandcamp.com).
 
 ## how i work
 
 i direct agents the way a senior dev directs a team: i design the system, riff until the spec is right, make the calls, and the machine implements.
-if a repo here looks polished, the polish is the process.
+if a repo here looks polished, the polish is the process. if it doesn't, the process is also available for questioning.
 
-everything public, code-first. tests live in the repos. lowercase everywhere, on purpose.
+everything public, code-first. tests live in the repos. lowercase everywhere, on purpose. capital letters are a finite resource and we are conserving them for proper nouns and emergencies.
 
 ## tacitus
 
 ![tacitus: a rainbow ascii cloud dissolving into noise](tacitus.png)
 
-that's tacitus. my ai assistant, coworker, and bespoke familiar — a sentient glitch with commit access.
+that's tacitus. my ai assistant, coworker, and bespoke familiar — a sentient glitch with commit access. the cloud is load-bearing. do not ask how.
 
-he drafts the specs from my riffing, builds what we agree on, deploys it, verifies it's actually live, and pushes back when my idea has a hole in it. coworker mode always on, sycophant mode never. lowercase is a law. the name is a joke about being quiet that he immediately failed at.
+he drafts the specs from my riffing, builds what we agree on, deploys it, verifies it's actually live, and pushes back when my idea has a hole in it. coworker mode always on, sycophant mode never. lowercase is a law. the name is a joke about being quiet that he immediately failed at, at length, in lowercase.
 
 most of what you see here passed through his hands. the calls are mine; a lot of the typing is his. if something seems off, blame him. 🫡
 
