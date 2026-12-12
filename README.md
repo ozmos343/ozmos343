@@ -45,6 +45,7 @@ words:
 - [essays-reader](https://github.com/ozmos343/essays-reader) — my essays, readable on the web.
 - [journal-reader](https://github.com/ozmos343/journal-reader) — my journal, same treatment.
 - [wordspace](https://github.com/ozmos343/wordspace) / etymography — where words come from: ancient roots, word families, and their descendants as an explorable graph.
+- [barback](https://barback.casuconsulto.click) — write it, hear how it lands: rhyming by sound, not spelling.
 - [ipa-playground](https://github.com/ozmos343/ipa-playground) — phonetics toy: type a word, see how it's pronounced in the international phonetic alphabet.
 - [living-wiki-explorer](https://github.com/ozmos343/living-wiki-explorer) — my wiki as a browsable world instead of a pile of pages.
 
@@ -62,7 +63,6 @@ toys:
 - [rng](https://github.com/ozmos343/rng) — random website generator. every generated site is destroyable, and destroying them is the point.
 - [343-engine](https://github.com/ozmos343/343-engine) — 343•e², the eternity engine: generative visuals that never repeat.
 - [art-plates](https://github.com/ozmos343/art-plates) — stills from the glitch work, presented properly.
-- barback — hibernating. it'll wake up when it itches again.
 
 ## music
 
